@@ -1,1 +1,1 @@
-# C_Number_guessing_game
+# PYTHON_Number_guessing_game
